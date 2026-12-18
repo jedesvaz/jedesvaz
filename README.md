@@ -80,8 +80,6 @@ Soy **ingeniero biomédico** y desarrollo **software y sistemas de machine learn
 
 ## Contact | Contacto
 
-## Contact | Contacto
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jesus-daniel-espinozavazquez/)
 [![Email: Work](https://img.shields.io/badge/Email-Work%20%7C%20Laboral-D14836?style=flat&logo=gmail&logoColor=white)](mailto:100jesusespinoza@gmail.com)
 [![Email: Research](https://img.shields.io/badge/Email-Research%20%7C%20Investigación-D14836?style=flat&logo=gmail&logoColor=white)](mailto:jedesvaz@gmail.com)
